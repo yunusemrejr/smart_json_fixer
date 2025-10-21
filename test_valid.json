@@ -1,0 +1,12 @@
+{
+    "name": "Jane Smith",
+    "age": 25,
+    "city": "San Francisco",
+    "is_active": true,
+    "hobbies": ["reading", "coding", "gaming"],
+    "address": {
+        "street": "456 Oak Ave",
+        "zip": "94102"
+    },
+    "phone": null
+}

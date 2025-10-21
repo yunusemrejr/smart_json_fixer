@@ -1,0 +1,3 @@
+# Smart JSON Fixer Dependencies
+# This app uses only Python standard library - no external dependencies required
+# Keeping this file for consistency and future extensibility

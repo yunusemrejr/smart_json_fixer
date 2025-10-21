@@ -1,0 +1,13 @@
+{
+    name: "John Doe",
+    age: 30,
+    city: 'New York',
+    is_active: True,
+    hobbies: ["reading", "coding", "gaming",], // trailing comma
+    address: {
+        street: "123 Main St",
+        zip: "10001"
+    },
+    // This is a comment
+    phone: null
+}
